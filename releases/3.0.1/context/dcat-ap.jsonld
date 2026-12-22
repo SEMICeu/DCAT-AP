@@ -665,11 +665,6 @@
     "Role": "http://www.w3.org/ns/dcat#Role",
     "Standard": "http://purl.org/dc/terms/Standard",
     "TemporalLiteral": "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "TimeInstant": "http://www.w3.org/2006/time#Instant",
-    "Xsd:dateTime": "http://www.w3.org/2001/XMLSchema#dateTime",
-    "Xsd:decimal": "http://www.w3.org/2001/XMLSchema#decimal",
-    "Xsd:duration": "http://www.w3.org/2001/XMLSchema#duration",
-    "Xsd:hexBinary": "http://www.w3.org/2001/XMLSchema#hexBinary",
-    "Xsd:nonNegativeInteger": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+    "TimeInstant": "http://www.w3.org/2006/time#Instant"
   }
 }
